@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<package>
+<package format="3">
   <name>youbot_description</name>
   <version>0.8.1</version>
   <description>Robot descriptions in form of URDF files and meshes</description>
@@ -11,8 +11,17 @@
 
   <!--url type="website">http://github.com/youbot/youbot_description</url-->
 
-  <author email="frederik.hegger@h-brs.de">Frederik Heger</author> -->
+  <author email="frederik.hegger@h-brs.de">Frederik Heger</author>
 
-  <buildtool_depend>catkin</buildtool_depend>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>xacro</exec_depend>
+  <test_depend>ament_cmake_pytest</test_depend>
+  <test_depend>ament_index_python</test_depend>
+  <test_depend>liburdfdom-tools</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
 
 </package>
